@@ -1,6 +1,6 @@
-# Custom Neural Network Engine (C++20)
+# Dynamic Neural Network Engine (C++20)
 
-A lightweight, high-performance neural network engine built from scratch in C++20. This engine features custom implementations of a dynamic multidimensional Tensor library, an adaptive learning rate scheduler, a mini-batching data loader, and optimized matrix math primitives.
+A lightweight, high-performance neural network engine built from scratch in C++20. This engine features a completely dynamic architecture supporting an arbitrary number of layers and customizable hidden neuron counts per layer. It includes custom implementations of a dynamic multidimensional Tensor library, an adaptive learning rate scheduler, a mini-batching data loader, and optimized matrix math primitives.
 
 ---
 
